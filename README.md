@@ -1,0 +1,1 @@
+Hadoop Distributed File System (HDFS) setup and configuration project completed during the VK Education Big Data internship. Includes Docker-based deployment, Hadoop configuration, and GitHub Actions workflow
